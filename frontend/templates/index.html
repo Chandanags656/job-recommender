@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Job Recommender</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>💼 AI Job Recommendation System</h1>
+    <p class="subtitle">Upload your resume and find the best matching jobs</p>
+
+    <div class="upload-box">
+        <input type="file" id="fileInput" accept=".txt,.pdf">
+        <label for="fileInput" class="upload-label">
+            📄 Upload Resume
+        </label>
+        <p id="fileName"></p>
+    </div>
+
+    <button onclick="uploadResume()">Find Jobs</button>
+
+    <div id="results"></div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

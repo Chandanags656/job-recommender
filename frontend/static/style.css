@@ -1,0 +1,125 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+  height: 100vh;
+}
+
+/* CONTAINER */
+.container {
+  width: 70%;
+  margin: auto;
+  margin-top: 50px;
+  padding: 30px;
+
+  background: white;
+  border-radius: 15px;
+
+  /* BOX MODEL */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* TITLE */
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: gray;
+  margin-bottom: 30px;
+}
+
+/* UPLOAD BOX */
+.upload-box {
+  border: 2px dashed #aaa;
+  padding: 30px;
+  text-align: center;
+  border-radius: 10px;
+  margin-bottom: 20px;
+
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.upload-box:hover {
+  border-color: #007bff;
+  background-color: #f0f8ff;
+}
+
+/* HIDE INPUT */
+input[type="file"] {
+  display: none;
+}
+
+/* CUSTOM BUTTON */
+.upload-label {
+  background: #007bff;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+.upload-label:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+/* MAIN BUTTON */
+button {
+  width: 100%;
+  padding: 15px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* BUTTON EFFECT */
+button:hover {
+  background: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* JOB CARD */
+.job {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+
+  /* BOX MODEL */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+
+  transition: 0.3s;
+}
+
+/* CARD HOVER */
+.job:hover {
+  transform: scale(1.02);
+}
+
+/* TEXT */
+.job h3 {
+  margin-bottom: 10px;
+}
+
+.job p {
+  color: #555;
+}
